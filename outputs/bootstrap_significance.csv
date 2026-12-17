@@ -1,0 +1,5 @@
+comparison,PR_AUC_difference,CI_95_low,CI_95_high,p_value
+XGBoost - Altman Z (original),0.2474,0.1672,0.3293,0.0
+XGBoost - Ohlson O (original),0.2476,0.1692,0.3285,0.0
+XGBoost - Logit (Altman ratios),0.2232,0.1499,0.2993,0.0
+XGBoost - Logit (Ohlson variables),0.1921,0.1247,0.2629,0.0
